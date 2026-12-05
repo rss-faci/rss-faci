@@ -1,12 +1,12 @@
 ## Ross Facione
 
-I work in federal market intelligence for defense and national security. I build the research systems behind business development: where the money went, what is open now, and where the budget is headed.
+I help companies grow in the federal market. I turn public government data into new business: the opportunities to pursue, the buyers and competitors behind them, and the timing to move early. Teams spend less time searching and more time on pursuits they can win.
 
 **Senior Business Intelligence Analyst (GovCon Intelligence and Federal Market Research)** at a private defense contractor. California, fully remote.
 
 ### The foundation: a three-layer framework
 
-Everything I do in the federal market runs on one framework. I set it up early in my defense work to keep a pulse on companies and competitive intelligence, and I have adapted it ever since. It reads three layers of public data together:
+Everything I do in the federal market is built on one framework. I set it up early in my defense work to keep a pulse on companies and competitive intelligence, and I have adapted it ever since. It reads three layers of public data together:
 
 1. **Historical:** awards. Who won, how much, from which office, and when it comes back up.
 2. **Active:** solicitations and forecasts. What is open now or about to be.
@@ -41,7 +41,7 @@ Most of my work lives in private repositories because it belongs to an employer 
 
 ### Background
 
-Before defense, I worked in telecom, from larger enterprises to a Series A fixed wireless startup ([Sail Internet](https://www.sailinternet.com/)), in roles from business development to network planning and site acquisition. I chose defense on purpose, and I work where startups and the federal market meet.
+Before defense, I worked in telecom, from larger enterprises to a Series A fixed wireless startup ([Sail Internet](https://www.sailinternet.com/)), in roles from business development to network planning and site acquisition. I chose defense on purpose, and I work where companies and the federal market meet.
 
 ### Credentials
 
@@ -57,7 +57,7 @@ Before defense, I worked in telecom, from larger enterprises to a Series A fixed
 
 ### Also
 
-I write [STARTUP DoD](https://startupdod.substack.com/), a newsletter on federal procurement pathways for defense startups.
+I write [STARTUP DoD](https://startupdod.substack.com/), a newsletter on federal procurement pathways for companies selling into defense and the federal government.
 
 ### Contact
 
