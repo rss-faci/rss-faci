@@ -4,6 +4,16 @@ I work in federal market intelligence for defense and national security. I build
 
 **Senior Business Intelligence Analyst (GovCon Intelligence and Federal Market Research)** at a private defense contractor. California, fully remote.
 
+### The foundation: a three-layer framework
+
+Everything I do in the federal market runs on one framework. I set it up early in my defense work to keep a pulse on companies and competitive intelligence, and I have adapted it ever since. It reads three layers of public data together:
+
+1. **Historical:** awards. Who won, how much, from which office, and when it comes back up.
+2. **Active:** solicitations and forecasts. What is open now or about to be.
+3. **Future:** the budget. What gets funded over the next several years.
+
+Market research, solicitation pipelines, lead identification, and growth strategy all start from these three layers. The full framework is in [federal-market-intel-framework](https://github.com/rss-faci/federal-market-intel-framework).
+
 ### What I do
 
 - **Solicitation pipelines.** Monitoring pre-solicitations, RFIs, Sources Sought, solicitations, and Industry Days, mapped to the capabilities they fit, with a shared calendar of milestones and deadlines.
@@ -12,15 +22,15 @@ I work in federal market intelligence for defense and national security. I build
 - **Budget analysis.** Department of War (DoW) budget exhibits and justification books mapped to capabilities and programs, plus foreign and allied budget trends in adjacent technologies.
 - **Lead identification and market outlooks.** Buying offices, competitors, and teaming partners turned into pipelines and outlooks for BD, sales, product, engineering, and marketing teams.
 
-### The framework I work from
+### Selected work
 
-Three layers of public data, read together:
+Most of my work lives in private repositories because it belongs to an employer or was built for a specific company. The contribution graph reflects it; the code stays private.
 
-1. **Historical:** awards. Who won, how much, from which office, and when it comes back up.
-2. **Active:** solicitations and forecasts. What is open now or about to be.
-3. **Future:** the budget. What gets funded over the next several years.
+- **Solicitation dashboard and tracker.** Monitors pre-solicitations and solicitations (RFIs, Sources Sought, RFPs, Industry Days) as a pipeline, maps each notice to aligned capabilities, and feeds a team calendar of milestones, key dates, and timelines. Built where no solicitation management process existed.
+- **Foreign and allied budget intelligence.** Reports to division leadership on foreign budget and territory trends in adjacent technologies, and whether those markets are worth pursuing.
+- **[National Security Opportunity Outlook, FY2027](https://rf-natsec-fy27.vercel.app/).** A 12-month outlook with pipeline, recompetes, buying offices, competitors, teaming partners, and a calendar. An independent work sample built on public data, using Maximus as the example company. Not affiliated with or endorsed by Maximus.
 
-### Public work
+### Public repositories
 
 | Repo | What it is |
 |---|---|
@@ -29,16 +39,26 @@ Three layers of public data, read together:
 | [solicitation-pipeline-demo](https://github.com/rss-faci/solicitation-pipeline-demo) | A solicitation pipeline dashboard on sample data ([live](https://rss-faci.github.io/solicitation-pipeline-demo/)) |
 | [awesome-federal-market-research](https://github.com/rss-faci/awesome-federal-market-research) | Official sources for federal market research, organized by question |
 
-Most of my work lives in private repositories because it belongs to an employer or was built for a specific company. The contribution graph reflects it; the code stays private.
+### Background
 
-### Work sample
+Before defense, I worked in telecom, from larger enterprises to a Series A fixed wireless startup ([Sail Internet](https://www.sailinternet.com/)), in roles from business development to network planning and site acquisition. I chose defense on purpose, and I work where startups and the federal market meet.
 
-**[National Security Opportunity Outlook, FY2027](https://rf-natsec-fy27.vercel.app/)**: a 12-month outlook with pipeline, recompetes, buying offices, competitors, teaming partners, and a calendar. An independent work sample built on public data, using Maximus as the example company. Not affiliated with or endorsed by Maximus.
+### Credentials
 
-### Writing
+- Gov Close Federal Sales Certification
+- Perplexity AI Business Fellowship, 2025
+- Certified in Open Source Intelligence (C|OSINT), McAfee Institute (in progress)
 
-**[STARTUP DoD](https://startupdod.substack.com/)**: a newsletter on federal procurement pathways for defense startups.
+### Tools
+
+- **Data:** SAM.gov, USAspending, DoW Comptroller budget exhibits and justification books, SBIR.gov, Congress.gov
+- **Build:** Python, Claude Code, GitHub, Supabase, Vercel, Firecrawl
+- **Work:** Notion, HubSpot
+
+### Also
+
+I write [STARTUP DoD](https://startupdod.substack.com/), a newsletter on federal procurement pathways for defense startups.
 
 ### Contact
 
-[LinkedIn](LINKEDIN_URL)
+[LinkedIn](https://www.linkedin.com/in/rossfacione/)
