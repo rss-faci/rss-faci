@@ -41,7 +41,7 @@ Most of my work lives in private repositories because it belongs to an employer 
 
 ### Background
 
-Before defense, I worked in telecom, from larger enterprises to a Series A fixed wireless startup ([Sail Internet](https://www.sailinternet.com/)), in roles from business development to network planning and site acquisition. I chose defense on purpose, and I work where companies and the federal market meet.
+Before defense, I worked in telecom, from larger enterprises to a Series A fixed wireless startup, in roles from business development to network planning and site acquisition. I chose defense on purpose, and I work where companies and the federal market meet.
 
 ### Credentials
 
